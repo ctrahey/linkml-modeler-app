@@ -31,7 +31,7 @@ WORKDIR /src
 # All workspace manifests must be present for the lockfile to validate, but
 # the filtered install below only downloads deps for web and its workspace
 # dependencies (notably skipping the Electron binary).
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.base.json ./
 COPY packages/core/package.json packages/core/
 COPY packages/web/package.json packages/web/
 COPY packages/electron/package.json packages/electron/

@@ -1,0 +1,12 @@
+# Applies to image builds with the repo root as context (deploy/web/Dockerfile.web).
+.git
+.github
+node_modules
+**/node_modules
+**/dist
+**/release
+**/coverage
+**/.vite
+**/playwright-report
+**/test-results
+docs
